@@ -1,0 +1,6 @@
+
+1. jalankan "open-allport.bat" (di folder asset) untuk membuka semua port (atau bisa membuka manual port 80, 443, 3000, 3001, 3002, 3003).
+2. pindahkan folder nginx (di folder asset) ke directory C:, sehingga akan seperti ini "C:/nginx/nginx.exe"
+3. jalankan "start-nginx.bat"
+4. buka cmd di folder "portalAndEmail-V3-BUYER", kemudian "npm start"
+5. selesai

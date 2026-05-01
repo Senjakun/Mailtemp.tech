@@ -1,0 +1,22 @@
+<svg width="1500" height="360" viewBox="0 0 1500 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="70" y1="80" x2="360" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#19B9F2"/>
+      <stop offset="0.5" stop-color="#7C4DFF"/>
+      <stop offset="1" stop-color="#FF2F6D"/>
+    </linearGradient>
+    <linearGradient id="t" x1="910" y1="70" x2="1430" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#446DFF"/>
+      <stop offset="0.5" stop-color="#954CFF"/>
+      <stop offset="1" stop-color="#FF2F6D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="360" rx="48" fill="#FFFFFF"/>
+  <path d="M116 112C116 93.2223 131.222 78 150 78H362C380.778 78 396 93.2223 396 112V248C396 266.778 380.778 282 362 282H150C131.222 282 116 266.778 116 248V112Z" stroke="url(#g)" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M128 112L238 202L384 112" stroke="url(#g)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M318 232H356" stroke="url(#g)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M50 122H86" stroke="#1CB8EF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M64 178H94" stroke="#1CB8EF" stroke-width="18" stroke-linecap="round"/>
+  <text x="470" y="220" font-family="Inter, Arial, Helvetica, sans-serif" font-size="98" font-weight="900" letter-spacing="-4" fill="#070B18">MAILTEMP</text>
+  <text x="930" y="220" font-family="Inter, Arial, Helvetica, sans-serif" font-size="98" font-weight="900" letter-spacing="-4" fill="url(#t)">.TECH</text>
+</svg>

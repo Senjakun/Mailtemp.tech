@@ -1,0 +1,48 @@
+{
+  "name": "consolidated-web-portal",
+  "version": "2.0.0",
+  "description": "Consolidated web portal with email, address generator, and TOTP services",
+  "main": "portal.js",
+  "scripts": {
+    "start": "node portal.js",
+    "start:dev": "node --expose-gc portal.js",
+    "start:pm2": "pm2 start portal.js --name 'web-portal' --max-memory-restart 900M",
+    "stop": "pm2 stop web-portal",
+    "restart": "pm2 restart web-portal",
+    "logs": "pm2 logs web-portal",
+    "test": "node --expose-gc portal.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "express": "^4.21.2",
+    "mailparser": "^3.6.5",
+    "moment-timezone": "^0.5.43",
+    "polygon-lookup": "^2.1.0",
+    "smtp-server": "^3.12.0",
+    "mysql2": "^3.15.1"
+  },
+  "optionalDependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "web-portal",
+    "email-service",
+    "address-generator",
+    "totp",
+    "2fa",
+    "consolidated"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/consolidated-web-portal.git"
+  }
+}
